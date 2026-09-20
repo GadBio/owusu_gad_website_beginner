@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset = "UTF-8">
+    <meta name = "viewport" content = "width = device-width, initial-scale = 1">
+    <meta http-equiv = "X -UA-Compatible" content = "ie=edge">
+    <title>E-COMMERCE WEBSITE</title>
+    <link rel = "stylesheet" href = "./dreams.css">
+</head>
+<body class = "bodyintro">
+    <div class = "mainheading">
+        <li>
+            <h4 id = "intro1">Intro</h4>
+            <h4 id = "about">About</h4>
+            <h4 id = "shop">Shop</h4>
+        </li>
+        <button>
+            
+        </button>
+        <div id = "carTfooter">
+            
+            <button id ="cartbtn" onclick = "toggleCart()">
+                <span id = "cartcount">CART ITEM: 0</span>|Total AMOUNT TO BE PAID :$<span id = "totalprice">0</span>
+                <div id ="cartmodel" class ="modal">
+                    <div class ="modal-content">
+                        <span class = "close" onclick = "toggleModal()">INNER DETAILS</span>
+                        <h3>CART ITEMS</h3>
+                        <div id ="cartitems">
+                            <p>Your cart is empty</p>
+                        
+                        </div>
+                        <hr>
+                        <li class = "item-section">
+                            <ul>NUMBER</ul>
+                            <ul>PRODUCT NAME</ul>
+                            <ul>PRICE</ul>
+                            <ul id = minusplus>QUANTITY</ul>
+                            <ul>BUTTON</ul>
+                        </li>
+                        <li>
+                            
+                        </li>
+                        <h3>USER DETAILS</h3>
+                        <input type ="text" id ="username" placeholder="FULL NAME">
+                        <input type ="tel" id = "userphone" placeholder="PHONE NUMBER">
+                        <hr>
+                        <h3>TOTAL AMOUNT:$<spann id = "modaltotal">0</span></h3>
+                        <hr>
+
+                        <button onclick ="checkout()">CHECKOUT</button>
+                        <button onclick ="clearCart()">CLEAR CART</button>
+                    </div>
+                </div>
+
+            </button>
+            
+        </div>
+        
+    </div>
+    <div class = "pictext">
+        <p1 id = "millenial">THE E-<br>
+            MILLENIAL<br>
+            STORE<br>
+        </p1>
+        <img src = "C:\Users\KH COMPUTERS\Desktop\DREAMS AND NIGHTMARES\mainscreen.jpeg" alt = "the main screen" height = "300px" width = "300px">
+    </div>
+    <button id = "shopnow">SHOP NOW</button>
+    </div>
+ 
+
+    <p id = "mainabout">E-Millenial store is an hypothetical online store for gadgets we beleieve every<br>
+                          Millinenial or Gen-Z should have today. We've got mobile phones,laptops,<br>
+                        smartwatches and other gadgets. Explore all our gadgets and choose the ones<br>
+                                                       that suits you
+    </p>
+
+    <div class = "mainshop">
+        <h3 id = "ourgadgets">OUR GADGETS</h3>
+        <section class = "gadgets">
+            <div class = "item">
+                <img src = "C:\Users\KH COMPUTERS\Desktop\DREAMS AND NIGHTMARES\airpods.jpeg">
+                <p>AIRPODS</p>
+                <button id = "btn-air" onclick = "toggleCart('air',25)">ADD TO CART</button>
+                <p id = "price-air"></p>
+            </div>
+            <div class = "item">
+                <img src = "C:\Users\KH COMPUTERS\Desktop\DREAMS AND NIGHTMARES\samsung.jpeg">
+                <p>SAMSUNG</p>
+                <button id = "btn-sam" onclick = "toggleCart('sam',80)">ADD TO CART</button>
+                <p id = "price-sam"></p>
+            </div>
+            <div class = "item">
+                <img src = "C:\Users\KH COMPUTERS\Desktop\DREAMS AND NIGHTMARES\ps5.jpeg">
+                <p>PS 5</p>
+                <button id = "btn-ps" onclick = "toggleCart('ps',10)">ADD TO CART</button>
+                <p id = "price-ps"></p>
+            </div>
+            
+        </section>
+        <section class = "gadgets2">
+            <div class = "item2">
+                <img src = "C:\Users\KH COMPUTERS\Desktop\DREAMS AND NIGHTMARES\laptop.jpeg">
+                <p>LAPTOP</p>
+                <button id = "btn-lp" onclick = "toggleCart('lp',30)">ADD TO CART</button>
+                <p id = "price-lp"></p>
+
+            </div>
+            <div class = "item2">
+                <img src = "C:\Users\KH COMPUTERS\Desktop\DREAMS AND NIGHTMARES\PIXEL.jpeg">
+                <p>PIXEL 4A</p>
+                <button id = "btn-px" onclick = "toggleCart('px',50)">ADD TO CART</button>
+                <p id = "price-px"></p>
+            </div>
+            <div class = "item2">
+                <img id = "access" src = "C:\Users\KH COMPUTERS\Desktop\DREAMS AND NIGHTMARES\accessories.jpeg">
+                <p>ACCESSORIES</p>
+                <button id = "btn-acc" onclick = "toggleCart('acc',90)">ADD TO CART</button>
+                <p id = "price-acc"></p>
+            </div>
+        </section> 
+    </div>
+    
+        <footer>
+            <small id = "write">
+                
+                Designed & Crafted By OWUSU GAD BIO
+            </small>
+        </footer>
+    <script src = "dreams.js"></script> 
+    
+</body>
+</html>
